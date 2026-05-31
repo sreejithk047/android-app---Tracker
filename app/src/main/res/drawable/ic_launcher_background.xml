@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#FF090A10"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF1A102E"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Cyan neon grid lines matching Solo Leveling aesthetic -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M0,36h108 M0,72h108 M36,0v108 M72,0v108"
+        android:strokeWidth="0.5"
+        android:strokeColor="#3300F0FF" />
+</vector>

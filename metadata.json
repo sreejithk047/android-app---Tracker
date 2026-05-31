@@ -1,0 +1,6 @@
+{
+  "name": "Task Complete",
+  "description": "A solo leveling inspired quest and task manager with gamified XP level-ups, streaks, and stylized neon visual UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
